@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#174f46">
+  <title>Book Appointment | Spa Book Rajkot</title>
+  <link rel="icon" href="assets/sbr.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Spa Book Rajkot home">
+        <img class="brand-logo" src="assets/sbr.jpeg" alt="Spa Book Rajkot">
+      </a>
+      <a class="back-link" href="index.html">← Back</a>
+    </header>
+
+    <section class="booking-card" id="booking-card" aria-labelledby="page-title">
+      <div class="intro">
+        <p class="eyebrow">YOUR MOMENT OF CALM</p>
+        <h1 id="page-title">Book your<br><em>spa experience</em></h1>
+        <p class="location"><span aria-hidden="true">⌖</span> Rajkot, Gujarat</p>
+      </div>
+
+      <form id="booking-form">
+        <fieldset>
+          <legend><span>1</span> Choose a service</legend>
+          <label class="visually-hidden" for="service-select">Choose a spa service</label>
+          <select class="service-select" id="service-select" name="service">
+            <option value="Dry Massage" data-price="799">Dry Massage — ₹799</option>
+            <option value="Oil Massage" data-price="899">Oil Massage — ₹899</option>
+            <option value="Cream Massage" data-price="999">Cream Massage — ₹999</option>
+            <option value="Scrub Massage" data-price="999">Scrub Massage — ₹999</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>2</span> Pick a date</legend>
+          <div class="date-row">
+            <input id="date" name="date" type="date" required aria-label="Appointment date">
+          </div>
+          <p class="date-note">Appointments are available for today only.</p>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>3</span> Select a time</legend>
+          <label class="visually-hidden" for="time-select">Choose an appointment time</label>
+          <select class="time-select" id="time-select" name="time" required>
+            <option value="" disabled selected>Select an appointment time</option>
+            <option value="11:30 AM">11:30 AM</option>
+            <option value="12:00 PM">12:00 PM</option>
+            <option value="12:30 PM">12:30 PM</option>
+            <option value="1:00 PM">1:00 PM</option>
+            <option value="1:30 PM">1:30 PM</option>
+            <option value="2:00 PM">2:00 PM</option>
+            <option value="2:30 PM">2:30 PM</option>
+            <option value="3:00 PM">3:00 PM</option>
+            <option value="3:30 PM">3:30 PM</option>
+            <option value="4:00 PM">4:00 PM</option>
+            <option value="4:30 PM">4:30 PM</option>
+            <option value="5:00 PM">5:00 PM</option>
+            <option value="5:30 PM">5:30 PM</option>
+            <option value="6:00 PM">6:00 PM</option>
+            <option value="6:30 PM">6:30 PM</option>
+            <option value="7:00 PM">7:00 PM</option>
+            <option value="7:30 PM">7:30 PM</option>
+            <option value="8:00 PM">8:00 PM</option>
+            <option value="8:30 PM">8:30 PM</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>4</span> Your details</legend>
+          <div class="details-grid">
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" autocomplete="name" placeholder="Full name" required>
+            </label>
+            <label>
+              <span>Mobile</span>
+              <input name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </label>
+          </div>
+        </fieldset>
+
+        <p class="booking-error" id="booking-error" role="alert" hidden></p>
+
+        <button class="book-button" type="submit">
+          <span>Confirm booking</span>
+          <strong id="total">₹1,499</strong>
+        </button>
+      </form>
+    </section>
+
+    <section class="confirmation" id="confirmation" hidden aria-live="polite">
+      <span class="confirmation-mark">✓</span>
+      <p class="eyebrow">APPOINTMENT REQUESTED</p>
+      <h2>Booking request ready</h2>
+      <p id="confirmation-details"></p>
+      <p class="whatsapp-note">Review the receipt in WhatsApp and tap Send to deliver it.</p>
+      <a class="whatsapp-button" id="whatsapp-receipt" href="#" target="_blank" rel="noopener noreferrer">Send receipt on WhatsApp <span aria-hidden="true">→</span></a>
+      <a class="hero-button" href="index.html">Back to home</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
